@@ -1,1 +1,1 @@
-Empowering lives through health, education innovation, and opportunity
+Empowering lives through health, education innovation, and opportunity in Furtherance of longterm human and systemic capability

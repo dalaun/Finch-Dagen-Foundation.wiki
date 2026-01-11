@@ -10,7 +10,7 @@ The Trust Domain Ontology is a formal OWL 2 DL ontology that models private & fo
 
 **"Empowering lives through health, education, innovation, and opportunity in furtherance of longterm human and systemic capability"**
 
-This ontology formalizes how this mission statement becomes the authorizing document that legitimizes every operational instrument and expenditure.
+This ontology formalizes how this mission statement becomes the authorizing document that legitimizes every operational instrument and expenditure. Your mission statement is not about what you want to do. It is the rule that determines which instruments are legitimate when power is exercised.
 
 ## Core Innovation
 
